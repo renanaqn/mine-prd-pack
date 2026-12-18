@@ -375,6 +375,11 @@ hash = "ea8c641057971db36f10c4a8539ff83c9d61b2845611361910d4fcc5e785ab1f"
 metafile = true
 
 [[files]]
+file = "mods/quick-skin.pw.toml"
+hash = "5a3ac481a6981fbb3609f7f54bff40335182740a403a10d8ef185640a499942e"
+metafile = true
+
+[[files]]
 file = "mods/resourceful-lib.pw.toml"
 hash = "c1c0115c6c624471c08f94ca065bd6876505591df7eabde099a4868cf6397a13"
 metafile = true

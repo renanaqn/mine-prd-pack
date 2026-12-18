@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "README.md"
-hash = "53595e504eb688700e9b4ea5f023210dee5b81b416e1e89fba09f83d26eb6f45"
-
-[[files]]
 file = "mods/advancement-plaques.pw.toml"
 hash = "f52db67c560c6f4824f8bba1ac5efc3601c6699f13593277ae64a1143db9050b"
 metafile = true

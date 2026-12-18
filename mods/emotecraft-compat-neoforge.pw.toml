@@ -1,0 +1,13 @@
+name = "Emotecraft Compat (Neoforge/Forge)"
+filename = "emotecraft_compat-neoforge-1.21.1-0.2.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7b1456e945622255b46f427842e682372f97ca04"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9881694
+project-id = 1748005

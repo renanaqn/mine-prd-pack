@@ -1,0 +1,13 @@
+name = "Mine PRD"
+author = "Renan"
+version = "0.1.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "5a46ab06b207aa0e3684d02c3c24a22bd3fcdb3a295eff4a9fc616ff868dd266"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

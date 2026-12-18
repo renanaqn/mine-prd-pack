@@ -1,0 +1,7 @@
+_cliente/
+*.zip
+*.jar
+*.ps1
+LEIA-ME.txt
+falhas.txt
+.gitignore

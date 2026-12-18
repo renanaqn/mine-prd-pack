@@ -1,0 +1,6 @@
+@"
+_cliente/
+*.zip
+*.jar
+falhas.txt
+"@ | Out-File -Encoding ascii .gitignore

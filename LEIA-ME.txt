@@ -1,0 +1,60 @@
+MINE PRD 2.0 - COMO MONTAR O PACK
+=================================
+
+PASSO 1 - Preparar a pasta
+  1. Crie uma pasta, por exemplo C:\MinePRD-pack, e coloque estes arquivos dentro.
+  2. Abra o PowerShell nessa pasta (Shift + botao direito > "Abrir no Terminal").
+
+PASSO 2 - Parte automatica
+  powershell -ExecutionPolicy Bypass -File .\montar-pack.ps1
+
+  O script instala o Go e o packwiz se faltarem, cria o pack (NeoForge 1.21.1)
+  e adiciona os mods com as dependencias (GeckoLib, bibliotecas etc. entram sozinhas).
+  Se o Go acabou de ser instalado e o comando "packwiz" nao for achado,
+  feche e abra o PowerShell e rode de novo: os mods ja adicionados nao duplicam.
+
+  No fim, se algum mod falhar, ele aparece em falhas.txt.
+  Para esses, use a busca interativa abaixo.
+
+PASSO 3 - Lista MANUAL (busca interativa)
+  Estes mods tem nome de pagina incerto ou existem em mais de uma versao.
+  Rode cada linha, leia a lista que aparece e escolha o numero certo
+  (sempre a versao NeoForge 1.21.1):
+
+  packwiz modrinth add "bosses of mass destruction"
+  packwiz modrinth add "artifacts+"
+  packwiz modrinth add "enhanced celestials 2 core"
+  packwiz modrinth add "enhanced celestials 2 default lunar events"
+  packwiz modrinth add "starcatcher"
+  packwiz modrinth add "emotecraft compat"
+  packwiz modrinth add "lets do furniture"
+
+  Se um deles nao aparecer no Modrinth, troque "modrinth" por "curseforge".
+  Atencao: alguns mods do CurseForge bloqueiam download por programas.
+  Nesses casos o packwiz avisa e voce baixa o .jar manualmente.
+
+  Opcionais do cliente (NAO coloque no pack, cada um instala se quiser):
+  Iris (shaders) e Sound Physics Remastered.
+
+PASSO 4 - Conferir
+  packwiz list       (mostra tudo o que entrou)
+  Confira se nao entrou nada que foi tirado da lista (ex.: Farmer's Delight,
+  Supplementaries, Chipped). Se entrou como dependencia obrigatoria, deixe.
+  Para remover:  packwiz remove nome-do-mod
+
+PASSO 5 - Gerar o zip dos jogadores
+  powershell -ExecutionPolicy Bypass -File .\gerar-zip-jogadores.ps1
+
+  Ele baixa os .jar de verdade, monta as pastas mods e config
+  e gera MinePRD-0.1.0.zip. No fim mostra a versao exata do NeoForge
+  para colocar no site.
+
+PASSO 6 - Testar
+  Crie um perfil NeoForge 1.21.1 (na versao mostrada) no seu launcher,
+  coloque as pastas mods e config do zip e abra o jogo.
+  Se crashar, mande o arquivo crash-reports/... ou logs/latest.log para o Claude.
+
+DEPOIS - Servidor e GitHub
+  Suba esta pasta para um repositorio publico no GitHub (git init / git push).
+  O servidor da Oracle baixa os mods de servidor com o packwiz-installer
+  apontando para o link raw do pack.toml.

@@ -116,6 +116,11 @@ hash = "f8d3d9d2c41da35bad1ee4c42e3357b567037d37bbaaed12caed32fe590a67c3"
 metafile = true
 
 [[files]]
+file = "mods/curios.pw.toml"
+hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
+metafile = true
+
+[[files]]
 file = "mods/data-anchor.pw.toml"
 hash = "b417d9f664fb066951e4114a4ed86ff981f890da23baa30225bf014cb8cb8229"
 metafile = true

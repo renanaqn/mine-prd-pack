@@ -246,6 +246,11 @@ hash = "ed1b3e347086aec4bcb090b1887144f7ec810a5705bdc31cca6c29afc6727ef7"
 metafile = true
 
 [[files]]
+file = "mods/in-control.pw.toml"
+hash = "5eb47d8a11fc16a05b570e1f63f227147f809b570e755fd58a58a86b363cca35"
+metafile = true
+
+[[files]]
 file = "mods/inventory-profiles-next.pw.toml"
 hash = "c4a8828bd2b0a110c4b32f67590c8d2cff28706f06ad7e26566ddd02cd2d76a0"
 metafile = true
@@ -448,11 +453,6 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "d14d2e8497d8ea4604222438da28ad3e802b271b6bc2ab293f65da05cc4a9eec"
-metafile = true
-
-[[files]]
-file = "mods/toms-storage-star-optimized.pw.toml"
-hash = "945a53cb1fef3ea65bc0d62c16623d2247dc45196ac9c1faedb7b43e5428fe96"
 metafile = true
 
 [[files]]

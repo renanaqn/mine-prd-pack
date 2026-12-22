@@ -96,8 +96,18 @@ hash = "a369f7b5d93fa49c2d4e8d0dcfd391dae0629bdef79963cd071f64d49f1ccd05"
 metafile = true
 
 [[files]]
+file = "mods/create-power-loader.pw.toml"
+hash = "d1a7402cc94a8a857d380f68bb9a19d8981a2b3223068a53d9054e97232f4167"
+metafile = true
+
+[[files]]
 file = "mods/create.pw.toml"
 hash = "e66c8649557c5df5d660e64b635576f8aa836c05b14e915b8f4ae119c704d7bf"
+metafile = true
+
+[[files]]
+file = "mods/createobbcollisioncrashfix.pw.toml"
+hash = "289f269840d49303796b189b1deae3f35ab848038bc749e36da0d2d10b1b03b4"
 metafile = true
 
 [[files]]
@@ -263,6 +273,11 @@ metafile = true
 [[files]]
 file = "mods/kotlin-for-forge.pw.toml"
 hash = "25f7a53ebcd6c163b9d688eafebec364ab523e493642bd29f7e523800e9a1eac"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "87761c7546a40d43764d7a53253267530b3be88ddc248006e173de1311e26b03"
 metafile = true
 
 [[files]]
@@ -436,8 +451,18 @@ hash = "d14d2e8497d8ea4604222438da28ad3e802b271b6bc2ab293f65da05cc4a9eec"
 metafile = true
 
 [[files]]
+file = "mods/toms-storage-star-optimized.pw.toml"
+hash = "945a53cb1fef3ea65bc0d62c16623d2247dc45196ac9c1faedb7b43e5428fe96"
+metafile = true
+
+[[files]]
 file = "mods/toms-storage.pw.toml"
-hash = "a303683e4c74640f419c31db329e9afc3ee8f388abc5c6a536dc6169c274b5c6"
+hash = "af78bb5306aa88d89bdc0274e6a9541283e61e39e2df92516a965866b79ff3bd"
+metafile = true
+
+[[files]]
+file = "mods/too-many-bows.pw.toml"
+hash = "37c221ceb312f04a344854b4fba58c7bdf3055f9989671c1f8b5cde3c6ebfc38"
 metafile = true
 
 [[files]]

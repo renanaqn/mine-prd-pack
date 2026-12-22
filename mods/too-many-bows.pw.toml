@@ -1,0 +1,13 @@
+name = "Too Many Bows"
+filename = "too_many_bows-neoforge-1.21.1-4.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "c559204e3aee0de4af2035a6050c58d0ba008608"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9566447
+project-id = 1141533
